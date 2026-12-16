@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HALSA IPE | Clearance Services</title>
+<style>
+:root {
+  --navy: #071b3a;
+  --blue: #1265b0;
+  --light: #eaf4ff;
+  --white: #ffffff;
+  --text: #24344a;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f8fd;
+  color: var(--text);
+}
+header {
+  background: var(--navy);
+  color: white;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.logo {
+  width: 45px;
+  height: 45px;
+  border: 2px solid #80c6ff;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  font-weight: bold;
+  color: #80c6ff;
+}
+.brand h2 { margin: 0; font-size: 21px; }
+.brand small {
+  display: block;
+  color: #a9d8ff;
+  letter-spacing: 2px;
+  margin-top: 4px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+}
+.hero {
+  background: linear-gradient(125deg, #071b3a, #1265b0);
+  color: white;
+  padding: 65px 7%;
+  text-align: center;
+}
+.hero h1 {
+  font-size: 38px;
+  margin: 0 0 15px;
+}
+.hero p {
+  max-width: 620px;
+  margin: auto;
+  line-height: 1.7;
+  color: #e0efff;
+}
+.hero button, .primary {
+  background: #1684db;
+  color: white;
+  border: 0;
+  padding: 14px 24px;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 22px;
+}
+.container {
+  width: 90%;
+  max-width: 1050px;
+  margin: 35px auto;
+}
+.section-title {
+  text-align: center;
+  color: var(--navy);
+  margin-bottom: 22px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 18px;
+}
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 3px 14px #102c5010;
+}
+.card h3 { color: var(--navy); }
+.icon { font-size: 28px; }
+.price {
+  color: var(--blue);
+  font-size: 30px;
+  font-weight: bold;
+}
+.panel {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  margin-top: 30px;
+  box-shadow: 0 3px 14px #102c5010;
+}
+.tabs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.tabs button {
+  padding: 11px 18px;
+  border: 1px solid #c9d9ea;
+  border-radius: 7px;
+  background: white;
+  cursor: pointer;
+}
+.tabs button.active {
+  background: var(--navy);
+  color: white;
+}
+form { max-width: 480px; }
+label {
+  display: block;
+  margin: 14px 0 6px;
+  font-weight: bold;
+  font-size: 14px;
+}
+input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbd7e4;
+  border-radius: 7px;
+  font-size: 15px;
+}
+button { font-size: 15px; }
+.notice {
+  background: var(--light);
+  padding: 15px;
+  border-left: 4px solid var(--blue);
+  border-radius: 5px;
+  line-height: 1.6;
+}
+.hidden { display: none; }
+footer {
+  background: var(--navy);
+  color: white;
+  padding: 30px 7%;
+  text-align: center;
+  line-height: 1.8;
+  margin-top: 45px;
+}
+footer a { color: #9bd4ff; }
+@media(max-width:600px) {
+  .hero h1 { font-size: 29px; }
+  nav { width: 100%; }
+  nav a { margin: 0 12px 0 0; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="logo">H</div>
+    <div>
+      <h2>HALSA IPE</h2>
+      <small>CLEARANCE SERVICES</small>
+    </div>
+  </div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#account">Account</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>Welcome to HALSA IPE</h1>
+  <p>
+    Your trusted destination for IPE clearance services.
+    Create an account, access your dashboard and manage
+    your clearance requests conveniently.
+  </p>
+  <button onclick="document.getElementById('account').scrollIntoView({behavior:'smooth'})">
+    Get Started
+  </button>
+</section>
+
+<section class="container" id="services">
+  <h2 class="section-title">Our Services</h2>
+  <div class="cards">
+    <div class="card">
+      <div class="icon">🛡️</div>
+      <h3>IPE Clearance</h3>
+      <p>Submit your IPE tracking ID for a clearance request.</p>
+    </div>
+    <div class="card">
+      <div class="icon">💳</div>
+      <h3>Wallet Funding</h3>
+      <p>Manage your account balance and payment transactions.</p>
+    </div>
+    <div class="card">
+      <div class="icon">📋</div>
+      <h3>Request Tracking</h3>
+      <p>Follow the progress of your submitted requests.</p>
+    </div>
+  </div>
+</section>
+
+<section class="container">
+  <div class="card" style="text-align:center">
+    <h2>Simple and Transparent Pricing</h2>
+    <div class="price">₦400</div>
+    <p>Per IPE clearance request</p>
+  </div>
+</section>
+
+<section class="container panel" id="account">
+  <h2>Customer Account</h2>
+  <div class="tabs">
+    <button class="active" id="loginTab" onclick="showForm('login')">Login</button>
+    <button id="registerTab" onclick="showForm('register')">Create Account</button>
+  </div>
+
+  <form id="loginForm" onsubmit="demoMessage(event)">
+    <h3>Welcome Back</h3>
+    <label>Email address</label>
+    <input type="email" required placeholder="Enter your email">
+    <label>Password</label>
+    <input type="password" required placeholder="Enter your password">
+    <button class="primary" type="submit">Login</button>
+  </form>
+
+  <form id="registerForm" class="hidden" onsubmit="demoMessage(event)">
+    <h3>Create Your Account</h3>
+    <label>Full name</label>
+    <input type="text" required placeholder="Enter your full name">
+    <label>Phone number</label>
+    <input type="tel" required placeholder="Enter your phone number">
+    <label>Email address</label>
+    <input type="email" required placeholder="Enter your email">
+    <label>Password</label>
+    <input type="password" minlength="8" required placeholder="Create a password">
+    <label>Referral code (optional)</label>
+    <input type="text" placeholder="Enter referral code">
+    <button class="primary" type="submit">Create Account</button>
+  </form>
+  <p class="notice">
+    This is the first website preview. Account registration
+    and login will be connected securely in a later step.
+    Do not enter real passwords or personal information here.
+  </p>
+</section>
+
+<section class="container panel">
+  <h2>Customer Dashboard Preview</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Wallet Balance</h3>
+      <div class="price">₦0.00</div>
+    </div>
+    <div class="card">
+      <h3>IPE Requests</h3>
+      <div class="price">0</div>
+    </div>
+    <div class="card">
+      <h3>Request Status</h3>
+      <p>Pending | Processing | Successful | Failed</p>
+    </div>
+  </div>
+</section>
+
+<section class="container panel">
+  <h2>Admin Dashboard Preview</h2>
+  <p>Secure administration area for authorised administrators.</p>
+  <div class="cards">
+    <div class="card"><h3>Customers</h3><p>Registration and verification</p></div>
+    <div class="card"><h3>Deposits</h3><p>Payment and wallet records</p></div>
+    <div class="card"><h3>Requests</h3><p>IPE request monitoring</p></div>
+    <div class="card"><h3>Reports</h3><p>Revenue and transaction reports</p></div>
+  </div>
+  <p class="notice">Admin access will be secured separately. This preview is not an admin login.</p>
+</section>
+
+<footer id="contact">
+  <h2>HALSA IPE</h2>
+  <p>CLEARANCE SERVICES</p>
+  <p>WhatsApp: <a href="https://wa.me/2349063128821">09063128821</a></p>
+  <p>Phone: 08141249575</p>
+  <p>Email: hanifgayu4124@gmail.com</p>
+  <p>© 2026 HALSA IPE. All rights reserved.</p>
+</footer>
+
+<script>
+function showForm(type) {
+  document.getElementById('loginForm').classList.toggle('hidden', type !== 'login');
+  document.getElementById('registerForm').classList.toggle('hidden', type !== 'register');
+  document.getElementById('loginTab').classList.toggle('active', type === 'login');
+  document.getElementById('registerTab').classList.toggle('active', type === 'register');
+}
+function demoMessage(event) {
+  event.preventDefault();
+  alert('This is a website preview. Real account services will be connected later.');
+}
+</script>
+</body>
+</html>
